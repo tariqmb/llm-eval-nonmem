@@ -1,0 +1,2 @@
+q_id,path_to_question,question_domain,question_category,question_intricacy,agent_id,agent_prompt_path,run_type,kb_version,run_date,run_timestamp,path_to_answer,path_to_expected_answer,expected_sources,score,llm_confidence,reviewer_confidence,gap_in_knowledge,sources_used,regression_from_prev,notes
+nm-00001,questions/nonmem/nm-00001.md,NONMEM,code-modification,intermediate,agent007,,naive,,2026-03-27,2026-03-27T00:00:00,answers/agent007/naive/nm-00001.md,,,4,,,,,First naive run on mu-referencing conversion question
